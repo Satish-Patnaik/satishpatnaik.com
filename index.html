@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Security: the page may load only its own files. No third-party scripts, styles, fonts,
+     images, frames or connections, no inline scripts, and no form submissions. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satish Patnaik Baggam, Ph.D. | Vision scientist, UC Irvine</title>
+<!-- Search engines may index the page; AI training and text and data mining are not permitted (see privacy.html#ai) -->
+<meta name="robots" content="index, follow, noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<meta name="description" content="Satish Patnaik Baggam is a vision scientist at the Gavin Herbert Eye Institute, UC Irvine. He studies the retina, lens and meibomian gland by combining bench experiments with single-cell and multi-omics analysis.">
+<meta name="author" content="Satish Patnaik Baggam">
+<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1524" media="(prefers-color-scheme: dark)">
+
+<link rel="canonical" href="https://satishpatnaik.com/">
+
+<!-- Social cards -->
+<meta property="og:url" content="https://satishpatnaik.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Satish Patnaik Baggam, Ph.D. | Vision scientist">
+<meta property="og:description" content="Retina, lens and meibomian gland research combining bench experiments with single-cell and multi-omics analysis.">
+<meta property="og:image" content="https://satishpatnaik.com/assets/img/satish-patnaik-square.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/satish-patnaik-square.jpg">
+<link rel="preload" href="assets/fonts/crimson-pro-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/theme.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Satish Patnaik Baggam",
+  "alternateName": ["Satish Patnaik", "Patnaik S", "Baggam S"],
+  "honorificSuffix": "Ph.D.",
+  "url": "https://satishpatnaik.com/",
+  "image": "https://satishpatnaik.com/assets/img/satish-patnaik-square.jpg",
+  "jobTitle": "Assistant Project Scientist",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of California, Irvine",
+    "department": "Gavin Herbert Eye Institute, Department of Ophthalmology"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Hyderabad" },
+    { "@type": "CollegeOrUniversity", "name": "GITAM University" }
+  ],
+  "knowsAbout": ["Retinopathy of prematurity", "Meibomian gland dysfunction", "Ocular lens", "Single-cell transcriptomics", "Multi-omics", "Metabolomics"],
+  "sameAs": [
+    "https://orcid.org/0000-0001-8240-6191",
+    "https://scholar.google.com/citations?user=Gc2_Oj8AAAAJ&hl=en",
+    "https://www.linkedin.com/in/dr-satish-patnaik-baggam-ph-d-259b7ba9/",
+    "https://github.com/Satish-Patnaik",
+    "https://scholarconnect.uci.edu/sbaggam"
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="#top" aria-label="Satish Patnaik Baggam, home">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle class="brand__pupil" cx="16" cy="16" r="3.5"/>
+      </svg>
+      <span class="brand__name">Satish Patnaik Baggam</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span>Menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#methods">Methods</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="site-nav__actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">Vision scientist · Gavin Herbert Eye Institute, UC Irvine</p>
+      <h1>Satish Patnaik Baggam<span class="hero__suffix">, Ph.D.</span></h1>
+      <p class="hero__lead">
+        I study how the tissues of the eye develop, age and fail, from the
+        <em>retina</em> of preterm infants to the <em>lens</em> and the
+        <em>meibomian gland</em>, by pairing bench experiments with single-cell
+        and multi-omics analysis.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#research">Read the research</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="profile-links" aria-label="Academic profiles">
+        <li><a href="https://orcid.org/0000-0001-8240-6191" target="_blank" rel="noopener me">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=Gc2_Oj8AAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Baggam+Satish+patnaik" target="_blank" rel="noopener">PubMed</a></li>
+        <li><a href="https://www.linkedin.com/in/dr-satish-patnaik-baggam-ph-d-259b7ba9/" target="_blank" rel="noopener me">LinkedIn</a></li>
+        <li><a href="https://github.com/Satish-Patnaik" target="_blank" rel="noopener me">GitHub</a></li>
+      </ul>
+    </div>
+
+    <figure class="portrait">
+      <div class="portrait__frame">
+        <picture>
+          <source type="image/webp" srcset="assets/img/satish-patnaik-480.webp 480w, assets/img/satish-patnaik-800.webp 800w" sizes="(min-width: 900px) 380px, 70vw">
+          <img src="assets/img/satish-patnaik-800.jpg" srcset="assets/img/satish-patnaik-480.jpg 480w, assets/img/satish-patnaik-800.jpg 800w" sizes="(min-width: 900px) 380px, 70vw" width="800" height="1000" alt="Portrait of Satish Patnaik Baggam" fetchpriority="high">
+        </picture>
+      </div>
+      <figcaption>Assistant Project Scientist<br>Department of Ophthalmology, UC Irvine</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>10+</dt><dd>years in vision research</dd></div>
+      <div><dt>~50</dt><dd>articles peer-reviewed for six journals</dd></div>
+      <div><dt>3</dt><dd>eye institutes: LVPEI, UCLA and UC Irvine</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================== ABOUT ============================== -->
+<section class="section" id="about" aria-labelledby="about-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">01</p>
+      <h2 id="about-h">About</h2>
+    </header>
+    <div class="section__body prose">
+      <p class="prose__lead">
+        I am a vision scientist with more than ten years of research experience in ocular
+        molecular genetics, transcriptomics and disease mechanisms.
+      </p>
+      <p>
+        My work spans the posterior and anterior segments of the eye: retinal neovascular
+        disease in preterm infants, the cell biology of the ocular lens, and the
+        differentiation and age-related atrophy of the meibomian gland. In each area I
+        combine bench experimentation (primary cell culture, animal models, microscopy,
+        zymography and LC-MS metabolomics) with large-scale analysis of bulk, single-cell
+        and single-nucleus RNA-seq, snATAC-seq, spatial transcriptomics and whole-exome
+        sequencing.
+      </p>
+      <p>
+        I am currently an Assistant Project Scientist in the laboratory of
+        Dr. James V. Jester at the UCI Gavin Herbert Eye Institute. Before that, I was a
+        postdoctoral scholar with Dr. Suraj P. Bhat at the Jules Stein Eye Institute, UCLA,
+        and completed my Ph.D. with Dr. Inderjeet Kaur at the L. V. Prasad Eye Institute,
+        affiliated with the University of Hyderabad, India.
+      </p>
+      <p class="note">
+        <strong>Finding my papers:</strong> I publish as <span class="nowrap">Patnaik S</span>
+        and <span class="nowrap">Baggam S</span>; the surname order varies by publisher.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== RESEARCH ============================== -->
+<section class="section section--tint" id="research" aria-labelledby="research-h">
+  <div class="wrap section__grid section__grid--wide">
+    <header class="section__head">
+      <p class="section__no">02</p>
+      <h2 id="research-h">Research</h2>
+      <p class="section__intro">Three tissues, one eye. Each stage of my training took on a different part of it, working from the back of the eye to the front.</p>
+    </header>
+
+    <div class="section__body">
+      <div class="atlas" data-active="meibomian">
+        <figure class="atlas__figure">
+          <svg class="eye" viewBox="-74 0 604 420" role="img" aria-labelledby="eye-title eye-desc">
+            <title id="eye-title">Sagittal section of the human eye</title>
+            <desc id="eye-desc">Schematic of the eye seen from the side. The meibomian glands sit in the eyelids at the front, the lens sits behind the iris, and the retina lines the back of the eye.</desc>
+
+            <!-- Eyelids with meibomian glands -->
+            <g class="tissue" data-tissue="meibomian">
+              <path class="eye__lid" d="M152,24 C118,60 100,112 112,166 L134,160 C146,136 176,104 222,72 L208,24"/>
+              <path class="eye__lid" d="M152,396 C118,360 100,308 112,254 L134,260 C146,284 176,316 222,348 L208,396"/>
+              <path class="tissue__duct" d="M127,159 C138,134 162,108 196,82"/>
+              <path class="tissue__acini" d="M127,159 C138,134 162,108 196,82"/>
+              <path class="tissue__duct" d="M127,261 C138,286 162,312 196,338"/>
+              <path class="tissue__acini" d="M127,261 C138,286 162,312 196,338"/>
+              <path class="tissue__hit" d="M152,24 C118,60 100,112 112,166 L134,160 C146,136 176,104 222,72 L208,24 Z"/>
+              <path class="tissue__hit" d="M152,396 C118,360 100,308 112,254 L134,260 C146,284 176,316 222,348 L208,396 Z"/>
+              <path class="eye__leader" d="M150,118 L30,94"/>
+              <text class="eye__label" x="24" y="88" text-anchor="end">Meibomian</text>
+              <text class="eye__label" x="24" y="109" text-anchor="end">glands</text>
+            </g>
+
+            <!-- Globe -->
+            <path class="eye__sclera" d="M181.8,117.7 A150,150 0 1 1 181.8,302.3"/>
+            <path class="eye__line" d="M181.8,117.7 A105,105 0 0 0 181.8,302.3"/>
+            <path class="eye__line eye__line--thin" d="M186,124.6 A97,97 0 0 0 186,295.4"/>
+            <path class="eye__iris" d="M187,128 L190,182 M187,292 L190,238"/>
+            <path class="eye__line eye__line--thin" d="M203,136 L217,151 M206,132 L222,148 M203,284 L217,269 M206,288 L222,272"/>
+            <path class="eye__line" d="M448,200 L524,190 M446,236 L524,244"/>
+            <text class="eye__minor" x="118" y="214" text-anchor="end">Cornea</text>
+            <text class="eye__minor" x="330" y="296">Vitreous</text>
+            <text class="eye__minor" x="524" y="270" text-anchor="end">Optic nerve</text>
+
+            <!-- Lens -->
+            <g class="tissue" data-tissue="lens">
+              <ellipse class="tissue__fill" cx="222" cy="210" rx="30" ry="62"/>
+              <ellipse class="tissue__hit" cx="222" cy="210" rx="42" ry="72"/>
+              <path class="eye__leader" d="M254,210 L288,210"/>
+              <text class="eye__label" x="294" y="215">Lens</text>
+            </g>
+
+            <!-- Retina -->
+            <g class="tissue" data-tissue="retina">
+              <path class="tissue__stroke" d="M220.3,96.1 A139,139 0 1 1 220.3,323.9"/>
+              <path class="tissue__hit tissue__hit--stroke" d="M220.3,96.1 A139,139 0 1 1 220.3,323.9"/>
+              <path class="eye__leader" d="M401,109 L432,74"/>
+              <text class="eye__label" x="436" y="70">Retina</text>
+            </g>
+          </svg>
+          <figcaption><span class="fig-no">Fig. 1</span> Sagittal section of the eye. Select a tissue to read the work behind it.</figcaption>
+        </figure>
+
+        <div class="atlas__detail">
+          <div class="tabs" role="tablist" aria-label="Research by tissue">
+            <button class="tab" role="tab" id="tab-meibomian" aria-controls="panel-meibomian" aria-selected="true" data-tissue="meibomian" type="button">
+              <span class="tab__when">Now</span><span class="tab__what">Meibomian gland</span>
+            </button>
+            <button class="tab" role="tab" id="tab-lens" aria-controls="panel-lens" aria-selected="false" tabindex="-1" data-tissue="lens" type="button">
+              <span class="tab__when">2022 to 2024</span><span class="tab__what">Lens</span>
+            </button>
+            <button class="tab" role="tab" id="tab-retina" aria-controls="panel-retina" aria-selected="false" tabindex="-1" data-tissue="retina" type="button">
+              <span class="tab__when">2015 to 2022</span><span class="tab__what">Retina</span>
+            </button>
+          </div>
+
+          <!-- Meibomian gland -->
+          <div class="panel" role="tabpanel" id="panel-meibomian" aria-labelledby="tab-meibomian" tabindex="0" data-tissue="meibomian">
+            <p class="panel__meta">2024 to present · Jester laboratory, Gavin Herbert Eye Institute, UC Irvine</p>
+            <h3>How meibomian glands renew, and why they fail with age</h3>
+            <p>
+              Meibomian gland dysfunction is the leading cause of evaporative dry eye. With age
+              the glands atrophy, their lipid output falls and the tear film becomes unstable.
+              Current treatment eases symptoms; it does not restore the gland.
+            </p>
+            <dl class="qmf">
+              <div><dt>Question</dt><dd>How do progenitor cells become mature, lipid-producing meibocytes, and where does that path break down in the ageing gland?</dd></div>
+              <div><dt>Approach</dt><dd>Single-nucleus multiome profiling, pairing snRNA-seq with snATAC-seq from the same nuclei, to follow gene expression and chromatin accessibility along the differentiation trajectory.</dd></div>
+              <div><dt>Finding</dt><dd>Age-related dysfunction disrupts progenitor-to-meibocyte differentiation. The aim now is regenerative: restore gland function, not only manage dry eye.</dd></div>
+            </dl>
+            <p class="panel__refs"><span>Presented</span> <a href="#pub-arvo-2026">ARVO 2026 talk</a></p>
+          </div>
+
+          <!-- Lens -->
+          <div class="panel" role="tabpanel" id="panel-lens" aria-labelledby="tab-lens" tabindex="0" data-tissue="lens">
+            <p class="panel__meta">2022 to 2024 · Bhat laboratory, Jules Stein Eye Institute, UCLA</p>
+            <h3>Cell-to-cell variation and mitochondrial metabolism in the lens</h3>
+            <p>
+              The lens owes its transparency and focusing power to fibre cells laid down in
+              strict order from the equator to the nucleus. It has long been treated as a
+              uniform tissue.
+            </p>
+            <dl class="qmf">
+              <div><dt>Question</dt><dd>Are lens cells as alike as assumed, and what does the epithelium of a cataractous human lens actually express?</dd></div>
+              <div><dt>Approach</dt><dd>Single-cell RNA-seq and GeoMx spatial transcriptomics of the developing mouse lens, and RNA-seq of human lens capsular epithelium collected at cataract surgery, checked by electron microscopy, quantitative RT-PCR and immunofluorescence.</dd></div>
+              <div><dt>Finding</dt><dd>Mitochondrial gene activity predominates in the central epithelium of the cataractous human lens, pointing to mitochondrial metabolism as a factor in lens transparency.</dd></div>
+            </dl>
+            <p class="panel__refs"><span>Presented</span> <a href="#pub-arvo-2025">ARVO 2025</a></p>
+          </div>
+
+          <!-- Retina -->
+          <div class="panel" role="tabpanel" id="panel-retina" aria-labelledby="tab-retina" tabindex="0" data-tissue="retina">
+            <p class="panel__meta">2015 to 2022 · Kaur laboratory, L V Prasad Eye Institute and University of Hyderabad</p>
+            <h3>Retinopathy of prematurity: mechanism and a tear-based marker</h3>
+            <p>
+              Retinopathy of prematurity (ROP) is a leading cause of childhood blindness.
+              Diagnosis still depends on repeated ophthalmoscopy of fragile preterm infants.
+            </p>
+            <dl class="qmf">
+              <div><dt>Question</dt><dd>What drives abnormal vessel growth in the preterm retina, and can it be detected without examining the retina itself?</dd></div>
+              <div><dt>Approach</dt><dd>Hypoxia models of human microglia, vitreous and tear samples from clinically staged infants, gelatin zymography, whole-exome sequencing, complement and cytokine profiling, and LC-MS metabolomics.</dd></div>
+              <div><dt>Finding</dt><dd>Under hypoxia, retinal microglia secrete MMP9, which degrades opticin, a matrix protein that restrains vessel growth. Blocking MMP activity rescued opticin, and MMP activity in infant tears tracked disease severity: a candidate non-invasive marker. Complement activation, Norrin-pathway variants and arachidonic acid metabolism each shaped severity.</dd></div>
+            </dl>
+
+            <div class="plates plates--single">
+              <figure class="plate">
+                <a class="plate__link" href="assets/img/research/fimmu-2017-complement-full.webp">
+                  <img src="assets/img/research/fimmu-2017-complement-thumb.webp" width="720" height="452" loading="lazy" alt="Diagram: complement components C3, C4 and C5 are cleaved; C3a and C5a activate macrophages, which secrete MMPs and angiogenic molecules. The MMPs degrade basement membrane and extracellular matrix, leading to angiogenesis.">
+                  <span class="plate__zoom" aria-hidden="true">Enlarge</span>
+                </a>
+                <figcaption><span class="fig-no">Fig. 2</span> Complement activation switches on macrophages and microglia, leading to matrix breakdown and new vessel growth. <span class="plate__credit">Figure 5 of <a href="https://doi.org/10.3389/fimmu.2017.01868" target="_blank" rel="noopener">Rathi et al., Front Immunol 2017</a>. © 2017 the authors. Reproduced under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>; resized, otherwise unchanged.</span></figcaption>
+              </figure>
+            </div>
+
+            <p class="panel__refs"><span>Key papers</span>
+              <a href="#pub-scirep-2021">Sci Rep 2021</a>
+              <a href="#pub-jnc-2024">J Neurochem 2024</a>
+              <a href="#pub-fimmu-2017">Front Immunol 2017</a>
+              <a href="#pub-bjo-2018">Br J Ophthalmol 2018</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PUBLICATIONS ============================== -->
+<section class="section" id="publications" aria-labelledby="pubs-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">03</p>
+      <h2 id="pubs-h">Publications</h2>
+      <p class="section__intro">Seven peer-reviewed articles, one book chapter and two conference abstracts. My name is set in bold.</p>
+    </header>
+
+    <div class="section__body">
+      <div class="filters" role="group" aria-label="Filter publications by type">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__n">10</span></button>
+        <button class="chip" type="button" data-filter="article" aria-pressed="false">Journal articles <span class="chip__n">7</span></button>
+        <button class="chip" type="button" data-filter="chapter" aria-pressed="false">Book chapter <span class="chip__n">1</span></button>
+        <button class="chip" type="button" data-filter="abstract" aria-pressed="false">Conference abstracts <span class="chip__n">2</span></button>
+      </div>
+      <p class="visually-hidden" role="status" aria-live="polite" id="pub-status"></p>
+
+      <ol class="pubs" reversed>
+        <li class="pub" id="pub-arvo-2026" data-type="abstract">
+          <p class="pub__year">2026</p>
+          <div class="pub__body">
+            <h3 class="pub__title">Age-related meibomian gland dysfunction disrupts progenitor-to-meibocyte differentiation revealed by single-nuclei multiome analysis</h3>
+            <p class="pub__authors"><b>Baggam S</b>, Kim J, Brown DJ, Anderson B, Jester JV.</p>
+            <p class="pub__venue"><i>Investigative Ophthalmology &amp; Visual Science.</i> 2026;67(7):5448. <span class="tag">Conference talk, ARVO 2026</span> <span class="tag tag--accent">First author</span></p>
+            <p class="pub__links"><button class="copy" type="button">Copy citation</button></p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-arvo-2025" data-type="abstract">
+          <p class="pub__year">2025</p>
+          <div class="pub__body">
+            <h3 class="pub__title">Mitochondrial gene activity predominates in the central epithelium of the cataractous human lens</h3>
+            <p class="pub__authors">Bhat SP, <b>Patnaik S</b>, Miller KM, Singh TV, Gangalum RK.</p>
+            <p class="pub__venue"><i>Investigative Ophthalmology &amp; Visual Science.</i> 2025;66(8):4031. <span class="tag">Conference abstract, ARVO 2025</span></p>
+            <p class="pub__links"><button class="copy" type="button">Copy citation</button></p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-ijms-2024" data-type="article">
+          <p class="pub__year">2024</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.3390/ijms251810028" target="_blank" rel="noopener">Potential involvements of cilia-centrosomal genes in primary congenital glaucoma</a></h3>
+            <p class="pub__authors">Pyatla G, Kabra M, Mandal AK, Zhang W, Mishra A, Bera S, Rathi S, <b>Patnaik S</b>, Anthony AA, Dixit R, Banerjee S, Shekhar K, Marmamula S, Kaur I, Khanna RC, Chakrabarti S.</p>
+            <p class="pub__venue"><i>International Journal of Molecular Sciences.</i> 2024;25(18):10028. <span class="tag">Journal article</span></p>
+            <p class="pub__summary">Rare CEP164 variants were found in 5.4% of a primary congenital glaucoma cohort, suggesting a role for cilia and centrosome biology in the disease.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.3390/ijms251810028" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/39337513/" target="_blank" rel="noopener">PubMed</a>
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11431959/" target="_blank" rel="noopener">Free full text</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-jnc-2024" data-type="article">
+          <p class="pub__year">2024</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1111/jnc.16190" target="_blank" rel="noopener">Arachidonic acid metabolism regulates the development of retinopathy of prematurity among preterm infants</a></h3>
+            <p class="pub__authors">Kumar S, <b>Patnaik S</b>, Joshi MB, Sharma N, Kaur T, Jalali S, Kekunnaya R, Mahajan A, Chakrabarti S, Kaur I.</p>
+            <p class="pub__venue"><i>Journal of Neurochemistry.</i> 2024;168(9):3171-3187. <span class="tag">Journal article</span></p>
+            <p class="pub__summary">Enzymes that metabolise arachidonic acid are dysregulated in ROP, and reduced EPHX2 points to a role in retinal neovascularisation and inflammation.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1111/jnc.16190" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/39073120/" target="_blank" rel="noopener">PubMed</a>
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7617615/" target="_blank" rel="noopener">Free full text</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-chapter-2022" data-type="chapter">
+          <p class="pub__year">2022</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1007/978-981-16-4247-0_9" target="_blank" rel="noopener">Molecular mechanisms in the pathogenesis of retinopathy of prematurity (ROP)</a></h3>
+            <p class="pub__authors">Kaur T, <b>Patnaik S</b>, Kumar S, Kaur I.</p>
+            <p class="pub__venue">In: <i>Genetics of Ocular Diseases.</i> Springer Nature Singapore; 2022:101-123. <span class="tag">Book chapter</span></p>
+            <p class="pub__summary">A review of the molecular pathways that drive ROP.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1007/978-981-16-4247-0_9" target="_blank" rel="noopener">DOI</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-scirep-2021" data-type="article">
+          <p class="pub__year">2021</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1038/s41598-021-86302-2" target="_blank" rel="noopener">An interplay of microglia and matrix metalloproteinase MMP9 under hypoxic stress regulates the opticin expression in retina</a></h3>
+            <p class="pub__authors"><b>Patnaik S</b>, Rai M, Jalali S, Agarwal K, Badakere A, Puppala L, Vishwakarma S, Balakrishnan D, Rani PK, Kekunnaya R, Chhablani PP, Chakrabarti S, Kaur I.</p>
+            <p class="pub__venue"><i>Scientific Reports.</i> 2021;11(1):7444. <span class="tag">Journal article</span> <span class="tag tag--accent">First author</span></p>
+            <p class="pub__summary">Hypoxia-activated microglia release MMP9, which lowers opticin in the retina; MMP levels in infant tears track the severity of ROP.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1038/s41598-021-86302-2" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/33811221/" target="_blank" rel="noopener">PubMed</a>
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8018966/" target="_blank" rel="noopener">Free full text</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-cer-2020" data-type="article">
+          <p class="pub__year">2020</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1080/02713683.2019.1665186" target="_blank" rel="noopener">Alteration of tear cytokine expressions in primary acquired nasolacrimal duct obstruction: potential insights into the etiopathogenesis</a></h3>
+            <p class="pub__authors">Ali MJ, <b>Patnaik S</b>, Kelkar N, Ali MH, Kaur I.</p>
+            <p class="pub__venue"><i>Current Eye Research.</i> 2020;45(4):435-439. <span class="tag">Journal article</span></p>
+            <p class="pub__summary">Multiplex profiling of 35 tear cytokines showed a disease-specific inflammatory and angiogenic signature in nasolacrimal duct obstruction.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1080/02713683.2019.1665186" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/31490706/" target="_blank" rel="noopener">PubMed</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-mmb-2019" data-type="article">
+          <p class="pub__year">2019</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1007/978-1-4939-9488-5_24" target="_blank" rel="noopener">Metabolomics applicable to retinal vascular diseases</a></h3>
+            <p class="pub__authors"><b>Patnaik S</b>, Jalali S, Joshi MB, Satyamoorthy K, Kaur I.</p>
+            <p class="pub__venue"><i>Methods in Molecular Biology.</i> 2019;1996:325-331. <span class="tag">Journal article</span> <span class="tag tag--accent">First author</span></p>
+            <p class="pub__summary">A protocol for LC-MS/MS metabolite profiling of vitreous humour, used as a surrogate for the retina.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1007/978-1-4939-9488-5_24" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/31127565/" target="_blank" rel="noopener">PubMed</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-bjo-2018" data-type="article">
+          <p class="pub__year">2018</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.1136/bjophthalmol-2017-310958" target="_blank" rel="noopener">Mutation spectrum of NDP, FZD4 and TSPAN12 genes in Indian patients with retinopathy of prematurity</a></h3>
+            <p class="pub__authors">Rathi S, Jalali S, Musada GR, <b>Patnaik S</b>, Balakrishnan D, Hussain A, Kaur I.</p>
+            <p class="pub__venue"><i>British Journal of Ophthalmology.</i> 2018;102(2):276-281. <span class="tag">Journal article</span></p>
+            <p class="pub__summary">Screening of Norrin-signalling genes in 246 infants with ROP identified variants associated with the disease.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.1136/bjophthalmol-2017-310958" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/28982955/" target="_blank" rel="noopener">PubMed</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+
+        <li class="pub" id="pub-fimmu-2017" data-type="article">
+          <p class="pub__year">2017</p>
+          <div class="pub__body">
+            <h3 class="pub__title"><a href="https://doi.org/10.3389/fimmu.2017.01868" target="_blank" rel="noopener">Abnormal complement activation and inflammation in the pathogenesis of retinopathy of prematurity</a></h3>
+            <p class="pub__authors">Rathi S, Jalali S, <b>Patnaik S</b>, Shahulhameed S, Musada GR, Balakrishnan D, Rani PK, Kekunnaya R, Chhablani PP, Swain S, Giri L, Chakrabarti S, Kaur I.</p>
+            <p class="pub__venue"><i>Frontiers in Immunology.</i> 2017;8:1868. <span class="tag">Journal article</span></p>
+            <p class="pub__summary">Genetic variants and raised complement, cytokine and MMP9 levels in vitreous and tears link complement-driven inflammation to ROP.</p>
+            <p class="pub__links">
+              <a href="https://doi.org/10.3389/fimmu.2017.01868" target="_blank" rel="noopener">DOI</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/29312345/" target="_blank" rel="noopener">PubMed</a>
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5743907/" target="_blank" rel="noopener">Free full text</a>
+              <button class="copy" type="button">Copy citation</button>
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <p class="more">
+        Complete and current lists:
+        <a href="https://scholar.google.com/citations?user=Gc2_Oj8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>,
+        <a href="https://orcid.org/0000-0001-8240-6191" target="_blank" rel="noopener">ORCID</a>,
+        <a href="https://www.ncbi.nlm.nih.gov/myncbi/satish%20patnaik.baggam.1/bibliography/public/" target="_blank" rel="noopener">NCBI bibliography</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CAREER ============================== -->
+<section class="section section--tint" id="career" aria-labelledby="career-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">04</p>
+      <h2 id="career-h">Career</h2>
+    </header>
+
+    <div class="section__body">
+      <h3 class="sub">Positions</h3>
+      <ol class="timeline">
+        <li>
+          <p class="timeline__when">2024 to present</p>
+          <div>
+            <h4>Assistant Project Scientist</h4>
+            <p>Department of Ophthalmology, Gavin Herbert Eye Institute, University of California, Irvine</p>
+          </div>
+        </li>
+        <li>
+          <p class="timeline__when">2022 to 2024</p>
+          <div>
+            <h4>Postdoctoral Scholar</h4>
+            <p>Jules Stein Eye Institute, Department of Ophthalmology, University of California, Los Angeles</p>
+          </div>
+        </li>
+        <li>
+          <p class="timeline__when">2022</p>
+          <div>
+            <h4>Research Associate</h4>
+            <p>Prof. Brien Holden Eye Research Centre, L V Prasad Eye Institute, Hyderabad, India</p>
+          </div>
+        </li>
+        <li>
+          <p class="timeline__when">2015 to 2022</p>
+          <div>
+            <h4>CSIR-UGC Junior and Senior Research Fellow (Ph.D.)</h4>
+            <p>Kallam Anji Reddy Molecular Genetics Laboratory, L V Prasad Eye Institute, Hyderabad, India</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="sub">Education</h3>
+      <ol class="timeline">
+        <li>
+          <p class="timeline__when">2015 to 2022</p>
+          <div>
+            <h4>Ph.D., Molecular Genetics (Eye Disease)</h4>
+            <p>L V Prasad Eye Institute and University of Hyderabad, India</p>
+          </div>
+        </li>
+        <li>
+          <p class="timeline__when">2011 to 2013</p>
+          <div>
+            <h4>M.Sc., Biochemistry</h4>
+            <p>GITAM University, Visakhapatnam, India</p>
+          </div>
+        </li>
+        <li>
+          <p class="timeline__when">2009 to 2011</p>
+          <div>
+            <h4>B.Sc., Biotechnology, Biochemistry and Microbiology</h4>
+            <p>Rajah R.S.R.K. Ranga Rao College, Bobbili, India</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="two-col">
+        <div>
+          <h3 class="sub">Honours</h3>
+          <ul class="honours">
+            <li><span>2022</span> Young Scientist Award, 46th Annual Meeting of the Indian Society of Human Genetics</li>
+            <li><span>2019</span> International Travel Grant, Department of Biotechnology and CSIR, Government of India, for the ARVO Annual Meeting, Vancouver</li>
+            <li><span>2018</span> Best Oral Presentation, ARVO-India Annual Meeting, Hyderabad</li>
+            <li><span>2017–22</span> Senior Research Fellowship, CSIR-UGC, Government of India</li>
+            <li><span>2017</span> Prerna Award for service beyond the call of duty, L V Prasad Eye Institute</li>
+            <li><span>2013–17</span> Junior Research Fellowship, CSIR-UGC, Government of India (All India Rank 64)</li>
+            <li><span>2011</span> All India Rank 21, Pondicherry Central University M.Sc. Biotechnology entrance examination</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">Peer review</h3>
+          <p>Ad hoc reviewer since 2021. Reviewed approximately 50 articles for six international journals.</p>
+          <ul class="plain">
+            <li>Experimental Eye Research</li>
+            <li>Translational Vision Science &amp; Technology</li>
+            <li>Metabolism</li>
+            <li>Scientific Reports</li>
+            <li>BMC Ophthalmology</li>
+            <li>European Journal of Medical Research</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== METHODS ============================== -->
+<section class="section" id="methods" aria-labelledby="methods-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">05</p>
+      <h2 id="methods-h">Methods</h2>
+      <p class="section__intro">Equally at home at the bench and at the keyboard.</p>
+    </header>
+
+    <div class="section__body">
+      <div class="methods">
+        <section>
+          <h3>Genomics and transcriptomics</h3>
+          <ul>
+            <li>Bulk, single-cell and single-nucleus RNA-seq</li>
+            <li>snATAC-seq and single-nucleus multiome</li>
+            <li>Spatial transcriptomics (GeoMx and Xenium)</li>
+            <li>Whole-exome and Sanger sequencing</li>
+            <li>Quantitative RT-PCR</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Cell and tissue biology</h3>
+          <ul>
+            <li>Primary and established mammalian cell culture</li>
+            <li>Hypoxia models and animal models of ocular disease</li>
+            <li>Immunofluorescence and immunohistochemistry</li>
+            <li>Confocal, fluorescence and transmission electron microscopy</li>
+            <li>Live-cell imaging</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Proteins and metabolites</h3>
+          <ul>
+            <li>LC-MS/MS metabolomics of tears, vitreous and other ocular fluids</li>
+            <li>Gelatin zymography for MMP activity</li>
+            <li>Multiplex ELISA</li>
+            <li>Western blotting</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Computational analysis</h3>
+          <ul>
+            <li>Multi-omics data integration</li>
+            <li>Differential expression and pathway analysis</li>
+            <li>Trajectory and chromatin accessibility analysis</li>
+            <li>Biostatistics in R and Python</li>
+          </ul>
+        </section>
+      </div>
+
+      <h3 class="sub">Software I work in</h3>
+      <ul class="chips" aria-label="Software">
+        <li>R</li><li>Python</li><li>Bash</li><li>Seurat</li><li>Signac</li><li>ArchR</li><li>Scanpy</li>
+        <li>Cell Ranger</li><li>Space Ranger</li><li>DESeq2</li><li>edgeR</li><li>limma</li><li>GSEA</li>
+        <li>ComplexHeatmap</li><li>ggplot2</li><li>STAR</li><li>Salmon</li><li>GATK</li>
+        <li>Nextflow</li><li>Snakemake</li><li>Docker</li><li>Git</li><li>SLURM</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TOOLS ============================== -->
+<section class="section section--tint" id="tools" aria-labelledby="tools-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">06</p>
+      <h2 id="tools-h">Tools and code</h2>
+      <p class="section__intro">Free for anyone to use. The tools run in the browser, so data never leaves your computer.</p>
+    </header>
+
+    <div class="section__body">
+      <h3 class="sub">Browser tools for the bench and the figure</h3>
+      <p class="sub__note">All fourteen tools are listed here. They are hosted on my tools site, and each link opens in a new tab.</p>
+      <p class="privacy-note"><strong>Privacy:</strong> no sign-up and no tracking. Files and data you open in the tools are processed on your own computer and are never uploaded. <a href="privacy.html#tools">Privacy policy</a></p>
+      <ul class="toolgrid">
+        <li><a href="https://satish-patnaik.github.io/?/volcano-plot" target="_blank" rel="noopener"><b>Volcano plot</b><span>Publication-ready volcano plots for differential expression</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/box-plot" target="_blank" rel="noopener"><b>Box plot</b><span>Group comparisons with significance testing</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/heatmap-pca" target="_blank" rel="noopener"><b>Heatmap and PCA</b><span>Z-score heatmap and sample PCA from an expression matrix</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/realtime-pcr" target="_blank" rel="noopener"><b>Real-time PCR calculator</b><span>Fold change by the ΔΔCt method and PCR efficiency</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/primer-designer" target="_blank" rel="noopener"><b>Primer designer</b><span>Primer candidates with melting temperature by three methods</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/orf-finder" target="_blank" rel="noopener"><b>ORF finder</b><span>Six-frame ORF scan using NCBI codon tables</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/pairwise-alignment" target="_blank" rel="noopener"><b>Pairwise alignment</b><span>Global and local alignment of DNA or protein</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/sequence-massager" target="_blank" rel="noopener"><b>Sequence massager</b><span>Clean, format, reverse-complement and translate</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/concentration-converter" target="_blank" rel="noopener"><b>Concentration converter</b><span>Unit conversion, molecular weight and dilutions</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/image-converter" target="_blank" rel="noopener"><b>Image converter</b><span>Convert images between PNG, JPG, WebP and other formats</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/bioinformatics" target="_blank" rel="noopener"><b>Sequence analysis</b><span>Sequence analysis and alignment in the browser</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/tools" target="_blank" rel="noopener"><b>FASTA quick stats</b><span>Summary statistics for an uploaded FASTA file</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/tools" target="_blank" rel="noopener"><b>Document tools</b><span>Convert Word files to PDF and merge PDFs</span></a></li>
+        <li><a href="https://satish-patnaik.github.io/?/bioinformatics-help" target="_blank" rel="noopener"><b>Learning resources</b><span>Guides and references for common bioinformatics workflows</span></a></li>
+      </ul>
+      <p class="more"><a href="https://satish-patnaik.github.io/?/tools" target="_blank" rel="noopener">Open the tools site</a></p>
+
+      <h3 class="sub">Code</h3>
+      <ul class="repos">
+        <li>
+          <a href="https://github.com/Satish-Patnaik" target="_blank" rel="noopener">GitHub profile</a>
+          <span>Public repositories and code.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTACT ============================== -->
+<section class="section section--contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap section__grid">
+    <header class="section__head">
+      <p class="section__no">07</p>
+      <h2 id="contact-h">Contact</h2>
+    </header>
+
+    <div class="section__body">
+      <p class="contact__lead">Open to research collaboration.</p>
+      <p class="contact__text">
+        I welcome academic collaborations in ocular biology and in the analysis of
+        single-cell, single-nucleus, spatial and metabolomic data, as well as questions
+        about any of the work on this page. Email is the best way to reach me.
+      </p>
+
+      <div class="contact__grid">
+        <div>
+          <h3 class="sub">Email</h3>
+          <ul class="plain plain--lg">
+            <li><a href="mailto:sbaggam@hs.uci.edu">sbaggam@hs.uci.edu</a> <span class="muted">University</span></li>
+            <li><a href="mailto:satishbiochem1@gmail.com">satishbiochem1@gmail.com</a> <span class="muted">Personal</span></li>
+          </ul>
+          <h3 class="sub">Address</h3>
+          <p>Gavin Herbert Eye Institute<br>Department of Ophthalmology<br>University of California, Irvine<br>Irvine, California, USA</p>
+        </div>
+        <div>
+          <h3 class="sub">Profiles</h3>
+          <ul class="plain plain--lg">
+            <li><a href="https://orcid.org/0000-0001-8240-6191" target="_blank" rel="noopener me">ORCID</a> <span class="muted">0000-0001-8240-6191</span></li>
+            <li><a href="https://scholar.google.com/citations?user=Gc2_Oj8AAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Baggam+Satish+patnaik" target="_blank" rel="noopener">PubMed</a></li>
+            <li><a href="https://scholarconnect.uci.edu/sbaggam" target="_blank" rel="noopener me">UCI Scholar Connect</a></li>
+            <li><a href="https://www.linkedin.com/in/dr-satish-patnaik-baggam-ph-d-259b7ba9/" target="_blank" rel="noopener me">LinkedIn</a></li>
+            <li><a href="https://github.com/Satish-Patnaik" target="_blank" rel="noopener me">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <p>© 2026 Satish Patnaik Baggam. A personal academic website, not an official UC Irvine page. Last updated November 2026.</p>
+    <p class="site-footer__links"><a href="privacy.html">Privacy and legal</a> <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-labelledby="lightbox-caption">
+  <form method="dialog"><button class="lightbox__close" type="submit">Close</button></form>
+  <img alt="">
+  <p id="lightbox-caption"></p>
+</dialog>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+# Publishes the site to GitHub Pages on every push to main (and on demand from the Actions tab).
+#
+# Security notes
+# - Only the public site files are published (see "Stage public files"). README and workflow
+#   files are not part of the published site.
+# - Each action is pinned to a full commit SHA, so a hijacked tag cannot change what runs.
+#   The version it corresponds to is in the comment after it.
+# - The job gets the minimum permissions Pages needs; the checkout keeps no token on disk.
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Stage public files
+        run: |
+          mkdir _site
+          cp index.html privacy.html 404.html robots.txt sitemap.xml _site/
+          cp -r assets _site/
+          if [ -f CNAME ]; then cp CNAME _site/; fi
+          echo "Publishing:" && find _site -type f | sort
+
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
