@@ -6,26 +6,6 @@
   var root = document.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  /* ---------- Theme toggle ---------- */
-  var themeBtn = document.querySelector('.theme-toggle');
-  function currentTheme() {
-    var set = root.getAttribute('data-theme');
-    if (set) return set;
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  function labelTheme() {
-    if (themeBtn) themeBtn.setAttribute('aria-label', 'Switch to ' + (currentTheme() === 'dark' ? 'light' : 'dark') + ' theme');
-  }
-  if (themeBtn) {
-    labelTheme();
-    themeBtn.addEventListener('click', function () {
-      var next = currentTheme() === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-      labelTheme();
-    });
-  }
-
   /* ---------- Mobile navigation ---------- */
   var navBtn = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
